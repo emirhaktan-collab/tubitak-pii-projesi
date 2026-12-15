@@ -1,22 +1,422 @@
 ﻿[
   {
     "Id": "ISTEM_0001",
-    "Metin": "Aşağıdaki destek talebini müşteriye kibar bir yanıt olacak şekilde düzenler misin? Müşteri 71151275166 T.C. kimlik numarasıyla kayıt açmış, dönüş için +90 552 311 33 55 numarasını bırakmış.",
+    "Metin": "Aşağıdaki e-postayı daha kısa ve net bir üslupla yeniden yazar mısın? Merhaba ekip, haftalık sprint planlama toplantısını Perşembe sabah 10:00'a çektik. Herkesin kendi görev kartlarını önceden güncellemesi gerekiyor.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_temiz_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0002",
+    "Metin": "Bu duyuruyu kurum içi bültene uygun hale getir: Yeni yıldan itibaren yemekhane menüleri her Pazartesi sabahı iç portal üzerinden paylaşılacaktır.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_temiz_04",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0003",
+    "Metin": "Müşteriye nazik bir bilgilendirme mesajı hazırla: Talep ettiğiniz ürün şu an stoklarımızda tükenmiştir, tedarikçiden gelecek yeni sevkiyatın iki hafta içinde depoya ulaşması beklenmektedir.",
     "Senaryo": "destek_yazismasi",
-    "SablonAilesi": "destek_kimlik_tel_01",
+    "SablonAilesi": "destek_temiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0004",
+    "Metin": "Şu sipariş notunu maddeler halinde özetle: Üç adet ofis koltuğu ve iki adet çalışma masası montaj hizmeti olmadan standart paletle sevk edilecektir.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_temiz_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0005",
+    "Metin": "Metindeki anlatım bozukluklarını düzelt: Tedarikçi firma ile yapılan görüşme sonucunda teslimat sürelerinin kısaltılması ve ambalaj kalitesinin artırılması konusunda mutabakata varıldı.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_temiz_05",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0006",
+    "Metin": "Bu maili İngilizceye çevirir misin? Fiyat teklifiniz ekteki tabloda incelenmiş olup ödeme vadesinin 45 gün olarak güncellenmesini rica ederiz.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_temiz_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0007",
+    "Metin": "Destek talebine kibar bir kapanış cümlesi ekle: Bildirdiğiniz oturum açma hatası teknik ekip tarafından giderilmiştir. Tarayıcı önbelleğini temizleyip tekrar deneyebilirsiniz.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_temiz_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0008",
+    "Metin": "Aşağıdaki satış özetinden üç maddelik yönetici özeti çıkar: Son çeyrekte çevrimiçi kanal satışları geçen yıla göre yüzde 18 büyürken iade oranları yüzde 4 seviyesinde sabit kaldı.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_temiz_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0009",
+    "Metin": "İdari tutanağı daha resmi bir dile çevir: Bilgi işlem odasındaki kesintisiz güç kaynağının yıllık periyodik bakımı Cumartesi günü 09:00–12:00 saatleri arasında yapılacaktır.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_temiz_06",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0010",
+    "Metin": "Şu e-postanın tonunu yumuşat: Gönderdiğiniz rapor taslağında üçüncü çeyrek grafikleri eksik görünüyor, akşam olmadan güncel halini paylaşabilir misiniz?",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_temiz_04",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0011",
+    "Metin": "Müşteri sorusuna kısa bir cevap taslağı oluştur: Garanti kapsamındaki ürünlerde teknik servis inceleme süresi azami yirmi iş günüdür.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_temiz_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0012",
+    "Metin": "Sevkiyat raporunu sadeleştir: Marmara bölge deposundan çıkan 42 koli ürünün tamamı aynı gün içinde aktarma merkezine teslim edilmiştir.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_temiz_04",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0013",
+    "Metin": "Toplantı gündemini numaralandır: Bütçe revizyonu, stajyer alım takvimi, güvenlik yazılımı lisans yenilemesi ve yeni ofis yerleşim planı.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_temiz_07",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0014",
+    "Metin": "Bu e-postayı resmi tebrik mesajına dönüştür: Yeni görevinde başarılar diler, ortak projelerimizde verimli bir çalışma dönemi geçirmeyi temenni ederiz.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_temiz_05",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0015",
+    "Metin": "Aşağıdaki yardım metnini daha anlaşılır yap: Şifrenizi yeniledikten sonra mobil uygulamadan çıkış yapıp tekrar giriş yapmanız gerekmektedir.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_temiz_04",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0016",
+    "Metin": "Sipariş takip mesajını kibar bir dile çevir: 7115127517 numaralı siparişiniz hazırlanıyor aşamasındadır. Kargo çıkışı yapıldığında 32533250853 barkodu aktif olacaktır.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_zor_negatif_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0017",
+    "Metin": "Kargo firmasına gönderilecek şikayet metnini düzenle: 20785071965 takip numaralı gönderimiz üç gündür aktarma merkezinde bekliyor, acil teslimat talep ediyoruz.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_zor_negatif_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0018",
+    "Metin": "Şu e-postayı kısalt: Muhasebe biriminin kontrolü için 2035805873 nolu siparişin irsaliye numarası ve 20076127261 teslimat kodu sisteme girilmiştir.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_zor_negatif_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0019",
+    "Metin": "Depo kaydını özetle: Hasarlı dönen 16504762032 nolu paket tutanak altına alındı, yerine 1704074540 referansıyla yeni çıkış oluşturuldu.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_zor_negatif_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0020",
+    "Metin": "Destek talebine yanıt taslağı yaz: 8000609943 kodlu siparişinizde adres değişikliği yapılamıyor çünkü paket 60314754295 numarasıyla kuryeye teslim edilmiş.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_zor_negatif_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0021",
+    "Metin": "İdari tutanağı toparla: Kurum arşivinden talep edilen 70893711437 barkodlu evrak kolisi teslim alındı ve zimmet defterine 2125597672 belge numarasıyla işlendi.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_zor_negatif_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0022",
+    "Metin": "Bu notu müşteriye gönderilecek formata sok: İade kodunuz 5960390220, kargo takip numaranız 25409113378 olarak tanımlanmıştır.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_zor_negatif_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0023",
+    "Metin": "Lojistik özetini tek cümleye düşür: 10882982566 ve 22102997181 numaralı iki parça gönderi aynı araçla şubeye ulaştı.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_zor_negatif_04",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0024",
+    "Metin": "Şikayet metnini resmi yap: 3557153843 numaralı siparişte eksik ürün çıktığını bildirdik ancak depodan hâlâ dönüş yapılmadı.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_zor_negatif_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0025",
+    "Metin": "Evrak takip notunu düzenle: 9459811019 sayılı satın alma talebine ait cihazlar 74541998135 gönderi koduyla merkez depoya ulaştırıldı.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_zor_negatif_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0026",
+    "Metin": "Şu e-postayı resmi dile çevir: Merhaba, staj başvuru evraklarımı ekte iletiyorum. T.C. kimlik numaram 69872358244, ulaşabileceğiniz telefon ise 0555 697 27 34.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_tc_tel_01",
     "Kume": "atanmadi",
     "UretimBicimi": "sablon",
     "Varliklar": [
       {
-        "Baslangic": 91,
-        "Bitis": 102,
+        "Baslangic": 102,
+        "Bitis": 113,
         "VeriTuru": "TC_KIMLIK",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
       },
       {
-        "Baslangic": 151,
-        "Bitis": 168,
+        "Baslangic": 144,
+        "Bitis": 158,
         "VeriTuru": "TELEFON",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
@@ -31,13 +431,28 @@
     }
   },
   {
-    "Id": "ISTEM_0002",
-    "Metin": "Bu e-postayı daha resmi bir dile çevir: Merhaba, 4250853107 numaralı siparişiniz kargoya verildi. 85071965103 takip koduyla kargo firmasının sitesinden inceleyebilirsiniz.",
-    "Senaryo": "eposta_duzenleme",
-    "SablonAilesi": "eposta_kargo_temiz_01",
+    "Id": "ISTEM_0027",
+    "Metin": "Destek kaydını özetle: Müşteri deniz.koc9@deneme.org adresine şifre sıfırlama linkinin gelmediğini söyledi. Alternatif olarak 552-892-8095 numarasından SMS doğrulaması istedi.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_eposta_tel_01",
     "Kume": "atanmadi",
     "UretimBicimi": "sablon",
-    "Varliklar": [],
+    "Varliklar": [
+      {
+        "Baslangic": 31,
+        "Bitis": 52,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 126,
+        "Bitis": 138,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
     "Kontrol": {
       "Etiketleyen": "Emir",
       "KontrolEden": "Omer",
@@ -47,23 +462,23 @@
     }
   },
   {
-    "Id": "ISTEM_0003",
-    "Metin": "Şu metindeki yazım hatalarını düzelt: Fatura itirazı için elif.koc53@ornek.com adresine dekontu ilettim, ayrıca teyit için emre.arslan15@deneme.org üzerinden tekrar bilgi bekliyorum.",
-    "Senaryo": "eposta_duzenleme",
-    "SablonAilesi": "eposta_tekrarli_01",
+    "Id": "ISTEM_0028",
+    "Metin": "İdari yazıyı düzelt: Görevlendirme listesinde 58915265786 kimlik numaralı personelin e-posta bilgisi (mehmet.polat35@deneme.org) güncel değildir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_tc_eposta_01",
     "Kume": "atanmadi",
     "UretimBicimi": "sablon",
     "Varliklar": [
       {
-        "Baslangic": 58,
-        "Bitis": 78,
-        "VeriTuru": "EPOSTA",
+        "Baslangic": 46,
+        "Bitis": 57,
+        "VeriTuru": "TC_KIMLIK",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
       },
       {
-        "Baslangic": 123,
-        "Bitis": 147,
+        "Baslangic": 102,
+        "Bitis": 127,
         "VeriTuru": "EPOSTA",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
@@ -78,8 +493,1978 @@
     }
   },
   {
-    "Id": "ISTEM_0004",
-    "Metin": "İdari tutanak taslağını özetler misin? Personel sicil güncellemesi sırasında 10761272647 kimlik numarası hatalı girilmiş, doğrulama için insan kaynaklarına yönlendirilmesi gerekiyor.",
+    "Id": "ISTEM_0029",
+    "Metin": "Sipariş sorununu özetler misin? 7257519002 nolu siparişte fatura yanlış kesilmiş; doğru kimlik bilgisi 31228434704, yeni fatura selin.yildiz35@testmail.tr adresine gönderilecek.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_karma_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 103,
+        "Bitis": 114,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 128,
+        "Bitis": 154,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0030",
+    "Metin": "Aşağıdaki notu temizle, yorum ekleme: 31956390488, 555-381-9289, ahmet.sahin57@ornek.com",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_baglamsiz_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 38,
+        "Bitis": 49,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 51,
+        "Bitis": 63,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 65,
+        "Bitis": 88,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0031",
+    "Metin": "Müşteriye dönüş maili hazırla: 94669297036 numaralı kargonuz şubede bekliyor. Teslimat teyidi için +90 530 716 56 42 numarasını aradık, ulaşamadığımız için tekrar +90 530 716 56 42 üzerinden SMS geçtik.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_tekrarli_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 99,
+        "Bitis": 116,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 163,
+        "Bitis": 180,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0032",
+    "Metin": "Şu destek mesajındaki yazım hatalarını gider: Kimlik doğrulama formuna 26663601843 yazdım ama sistem kabul etmedi, oysa nüfus cüzdanımdaki numara bu.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_hatali_tc_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 71,
+        "Bitis": 82,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0033",
+    "Metin": "İdari tutanağı kısalt: Acil durum iletişim listesinde gece vardiyası sorumlusu için 0535 981 41 numarası kayıtlı ancak eksik rakam nedeniyle arama yapılamıyor.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_hatali_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 84,
+        "Bitis": 95,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0034",
+    "Metin": "Bu e-postayı daha kibar hale getir: Sözleşme taslağını emre.sahin16@ornek.com adresine attım, onaylandıktan sonra imzalı kopyayı yine emre.sahin16@ornek.com üzerinden bekliyorum.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_tekrarli_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 55,
+        "Bitis": 77,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 134,
+        "Bitis": 156,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0035",
+    "Metin": "Sipariş iptal kaydını maddelere böl: 6191616683 kodlu sipariş müşteri talebiyle iptal edildi. İade bilgilendirmesi emre.ozkan42@ornek.com adresine ve +90 552 598 58 70 numarasına iletildi.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_iptal_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 115,
+        "Bitis": 137,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 150,
+        "Bitis": 167,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0036",
+    "Metin": "Şu metni İngilizceye çevir: Fatura düzenlemesi için kimlik numarası (69623586308) ve geçerli bir iletişim adresi (emre.aksoy45@testmail.tr) gereklidir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_parantezli_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 69,
+        "Bitis": 80,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 114,
+        "Bitis": 138,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0037",
+    "Metin": "Destek kaydını sınıflandır: Müşteri 58044154094 nolu kargoyu teslim almadığını söylüyor. Kayıtlı numara 0535 535 74 47, ayrıca 27499529850 ile sistemde doğrulama yapıldı.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_karma_kargo_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 104,
+        "Bitis": 118,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 127,
+        "Bitis": 138,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0038",
+    "Metin": "Notu düzenle: 66853019682 kaydı onaylandı. Dönüş: 0555 612 23 43.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_baglamsiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 14,
+        "Bitis": 25,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 50,
+        "Bitis": 64,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0039",
+    "Metin": "Bu e-postaya resmi yanıt yaz: Hesap kapatma talebiniz alınmıştır. Güvenlik teyidi için 41060298808 kimlik bilgisi eşleştirilmiş olup son bildirim elif.koc13@testmail.tr adresine yapılacaktır. (41060298808 nolu kayıt arşivlenecektir.)",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_tekrarli_tc_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 87,
+        "Bitis": 98,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 146,
+        "Bitis": 168,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 193,
+        "Bitis": 204,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0040",
+    "Metin": "Kargo hasar raporunu özetle: 35006057579 barkodlu gönderi ıslanmış halde geldi, alıcı 544-900-4146 numarasından tutanak talep etti.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_kargo_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 86,
+        "Bitis": 98,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0041",
+    "Metin": "Şu şikayeti profesyonel dile çevir: E-faturamda T.C. numaram 88986079815 şeklinde yanlış basılmış, doğrusu 27988491200 olmalı. Lütfen düzeltip deniz.ozkan57@testmail.tr adresime yollayın.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_cift_tc_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 61,
+        "Bitis": 72,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      },
+      {
+        "Baslangic": 107,
+        "Bitis": 118,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 143,
+        "Bitis": 168,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0042",
+    "Metin": "İdari duyuruyu düzenle: Servis güzergâh değişikliği talepleri için insan kaynakları sorumlusu (kerem.yilmaz83@deneme.org) ile iletişime geçilebilir veya 0552 450 19 97 dahili/cep hattı aranabilir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_iletisim_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 95,
+        "Bitis": 120,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 153,
+        "Bitis": 167,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0043",
+    "Metin": "Sipariş teyit mesajını kısalt: 8590563117 nolu siparişiniz için alıcı telefonu 0530 237 51 görünüyor, kurye ulaşabilsin diye güncel numaranızı zeynep.yildiz70@ornek.com adresine iletiniz.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_hatali_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 79,
+        "Bitis": 90,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      },
+      {
+        "Baslangic": 143,
+        "Bitis": 168,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0044",
+    "Metin": "Bu e-postayı kontrol et: İki farklı çalışan için erişim izni istiyoruz; birinci kullanıcı melis.aydin61@deneme.org, ikinci kullanıcı ahmet.celik86@testmail.tr olarak tanımlanacak.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_cift_farkli_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 90,
+        "Bitis": 114,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 133,
+        "Bitis": 158,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0045",
+    "Metin": "Destek metnini özetle: Kullanıcı +90 555 967 38 31 ve +90 552 885 14 84 numaralarının ikisinin de kendi hesabına bağlı olduğunu, eski hattın silinmesini istediğini yazmış.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_cift_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 33,
+        "Bitis": 50,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 54,
+        "Bitis": 71,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0046",
+    "Metin": "Şu satırı tablo formatına çevir: 8782816647 | 56231114542 | 05355217123 | 73893224511",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_baglamsiz_tablo_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 46,
+        "Bitis": 57,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 60,
+        "Bitis": 71,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0047",
+    "Metin": "İdari dilekçeyi resmi hale getir: Eğitim katılım belgesinin tarafıma gönderilmesi için kimlik numaram 93764948190 olup iletişim adresim burak.demir67@testmail.tr şeklindedir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "idari_dilekce_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 102,
+        "Bitis": 113,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 136,
+        "Bitis": 161,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0048",
+    "Metin": "Müşteri mesajına kısa yanıt hazırla: mehmet.sahin71@deneme.org adresiniz sistemde kayıtlı görünüyor, şifre yenileme adımı için 05425299823 hattınıza kod gönderdik.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_eposta_tel_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 37,
+        "Bitis": 62,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 127,
+        "Bitis": 138,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0049",
+    "Metin": "Bu maili daha akıcı yap: Denetim sırasında 34536214021 olarak girilen kayıt hata verdi, kontrol edip mehmet.demir23@ornek.com adresine doğru listeyi atabilir misiniz?",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_hatali_tc_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 43,
+        "Bitis": 54,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      },
+      {
+        "Baslangic": 101,
+        "Bitis": 125,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0050",
+    "Metin": "Sipariş özetini sadeleştir: Kurumsal alım (7380408015) kapsamında teslimat yetkilisi olarak 78805980162 kimlikli personel atanmış, kapıda arama için 0555 367 21 34 verilmiştir.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "siparis_yetkili_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 92,
+        "Bitis": 103,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 149,
+        "Bitis": 163,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0051",
+    "Metin": "Aşağıdaki e-postayı daha akıcı bir Türkçeyle yeniden yazar mısın? Merhaba, yıl sonu bütçe toplantısı için hazırlanan sunum taslağını inceledim. Pazarlama kalemlerindeki artış gerekçelerini ikinci slayta eklersek yönetim onayı daha hızlı çıkacaktır.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_temiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0052",
+    "Metin": "Şu destek yanıtını daha samimi ama profesyonel bir tona çek: Yaşadığınız erişim kesintisi veri merkezindeki planlı bakım çalışmasından kaynaklanmıştır. Sistemler şu an normal seyrinde çalışmaktadır.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_temiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0053",
+    "Metin": "Bu sipariş özetini tek paragrafta toparla: Kurumsal kırtasiye alımında 50 kutu fotokopi kâğıdı, 120 adet klasör ve 30 adet beyaz tahta kalemi iki parça halinde merkez ofise sevk edilecektir.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_temiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0054",
+    "Metin": "İdari duyurudaki imla hatalarını düzelt: Yangın tatbikatı 18 Aralık Cuma günü saat 11:00'de ana binada gerçekleştirilecektir. Tüm kat sorumlularının toplanma alanında yoklama alması beklenmektedir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_temiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0055",
+    "Metin": "Bu maili İngilizceye çevir: Ekteki sözleşme metninde teslimat takvimiyle ilgili üçüncü maddeyi güncelledik. Hukuk biriminizin onayının ardından ıslak imza sürecini başlatabiliriz.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_temiz_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0056",
+    "Metin": "Müşteri sorusuna kısa bir cevap taslağı yaz: Mobil uygulamada karanlık tema seçeneği ayarlar menüsündeki görünüm sekmesi altından aktif edilebilmektedir.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_temiz_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0057",
+    "Metin": "Aşağıdaki satış notunu üç maddeye böl: Kış sezonu dış giyim kategorisinde mağaza stokları yeterli düzeydedir ancak çevrimiçi depoda orta beden ürünlerde hızlı tükenme gözlemlenmiştir.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_temiz_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0058",
+    "Metin": "Toplantı tutanağını resmi dile çevir: Bilgi güvenliği farkındalık eğitiminin tüm yeni başlayan çalışanlar için ilk otuz gün içinde zorunlu olarak tamamlanmasına karar verilmiştir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_temiz_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0059",
+    "Metin": "Şu e-postaya nazik bir ret cevabı oluştur: Değerli teklifiniz için teşekkür ederiz ancak bu dönem için yazılım danışmanlığı bütçemizi mevcut tedarikçilerimizle tamamlamış bulunuyoruz.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_temiz_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0060",
+    "Metin": "Destek talebi özetini kısalt: Kullanıcı rapor dışa aktarma ekranında PDF seçeneğinin yavaş çalıştığını bildirdi, geliştirme ekibine performans kaydı açıldı.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_temiz_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0061",
+    "Metin": "Depo sevkiyat notunu düzenle: Soğuk zincir ürünleri yalıtımlı araçlarla sabah 06:30'da dağıtıma çıkarıldı, sıcaklık kayıt cihazları sorunsuz çalıştı.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_temiz_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0062",
+    "Metin": "Kurum içi bilgilendirme metnini sadeleştir: Yıllık izin planlamalarının yıl sonu yoğunluğu başlamadan insan kaynakları portalına girilmesi gerekmektedir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_temiz_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0063",
+    "Metin": "Bu e-postanın giriş cümlesini güçlendir: Geçtiğimiz hafta gerçekleştirdiğimiz ürün tanıtım görüşmesine gösterdiğiniz ilgi için teşekkür eder, talep ettiğiniz teknik dokümanı ekte sunarız.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_temiz_04",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0064",
+    "Metin": "Yardım merkezi makalesini daha net yaz: İki aşamalı doğrulama kodunu alamıyorsanız telefonunuzun saat ayarının otomatik konumda olduğundan emin olunuz.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_temiz_04",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0065",
+    "Metin": "İdari yönergeyi özetle: Kurum araçlarının şehir dışı görevlerde kullanılabilmesi için en az iki iş günü öncesinden idari işler onayının alınması zorunludur.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_temiz_04",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0066",
+    "Metin": "Müşteriye bilgilendirme maili hazırla: 2216640578 numaralı siparişiniz paketlendi, 63450925198 takip numarasıyla akşam kargo firmasına teslim edilecektir.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_zor_neg_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0067",
+    "Metin": "Kargo şikayet kaydını özetle: 58265100296 barkodlu gönderi iki gündür dağıtım şubesinde görünüyor fakat alıcıya hiçbir bilgilendirme yapılmamış.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_zor_neg_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0068",
+    "Metin": "Sipariş iptal özetini tablo yap: İptal edilen sipariş 1881824741, geri dönen kargo kodu 29424301670, stok iade durumu onaylandı.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_zor_neg_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0069",
+    "Metin": "İdari evrak kaydını düzelt: Bakanlığa gönderilen resmi yazının posta barkodu 42649002044, kurum içi dosya referansı ise 9926680013 olarak kaydedilmiştir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_zor_neg_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0070",
+    "Metin": "Bu e-postayı kısalt: 4638741808 ve 5257517913 numaralı iki ayrı sipariş tek koli halinde birleştirilerek 54760597711 numarasıyla sevk edildi.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_zor_neg_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0071",
+    "Metin": "Destek talebine kibar bir cevap yaz: 65695361684 nolu kargonuzun teslimat adresi güncellenmiş olup yarın gün içinde tekrar dağıtıma çıkacaktır.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_zor_neg_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0072",
+    "Metin": "Lojistik notunu sadeleştir: 1597350401 numaralı toptan siparişin birinci kolisi 98999682440, ikinci kolisi ise 87969708175 barkoduyla çıkış yaptı.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_zor_neg_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0073",
+    "Metin": "Zimmet tutanağını resmi hale getir: Merkez depodan talep edilen yedek parçalar 50417214630 kargo koduyla teslim alınmış ve 1777957891 kayıt numarasıyla envantere eklenmiştir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_zor_neg_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0074",
+    "Metin": "İade süreci mailini toparla: 5328004706 kodlu siparişin iade kargosu (93338589510) depomuza ulaştı, kontrol sonrası ödeme bankanıza aktarılacaktır.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_zor_neg_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0075",
+    "Metin": "Şu destek notunu maddelendir: Müşteri 7777292751 numaralı siparişte yanlış renk ürün geldiğini, 38306226176 takip koduyla geri gönderdiğini bildirdi.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_zor_neg_03",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0076",
+    "Metin": "Şu e-postayı resmi dile çevir: Merhaba, fatura adresimi güncellemek istiyorum. T.C. kimlik numaram 67163484672, yeni faturayı murat.celik81@ornek.com adresine iletebilirsiniz.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_tc_eposta_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 99,
+        "Bitis": 110,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 126,
+        "Bitis": 149,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0077",
+    "Metin": "Destek talebini özetle: Müşteri 544-633-5518 numarasından aradığını ancak çağrının düştüğünü belirtti; 21954649268 kimlik numaralı aboneliği için geri arama bekliyor.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_tel_tc_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 32,
+        "Bitis": 44,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 103,
+        "Bitis": 114,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0078",
+    "Metin": "İdari yazıyı kontrol et: Kurum dışı seminer katılım listesinde yer alan personelin kimlik numarası 23624331060, iletişim telefonu +90 544 141 86 55 ve e-posta adresi can.polat36@ornek.com olarak işlenmiştir.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_tam_paket_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 99,
+        "Bitis": 110,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 130,
+        "Bitis": 147,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 166,
+        "Bitis": 187,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0079",
+    "Metin": "Sipariş notunu düzenle: 1230718956 nolu siparişin alıcısına +90 530 285 50 32 üzerinden ulaşılamadı. Kargo şubesi (26104847559) alıcıdan ahmet.yildiz64@testmail.tr adresine bilgi düştü.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_karma_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 60,
+        "Bitis": 77,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 137,
+        "Bitis": 163,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0080",
+    "Metin": "Sadece noktalama hatalarını düzelt: selin.kurt14@deneme.org; 05357909320; 44486081702.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_baglamsiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 36,
+        "Bitis": 59,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 61,
+        "Bitis": 72,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 74,
+        "Bitis": 85,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0081",
+    "Metin": "Bu e-postaya kibar bir yanıt yaz: Kimlik doğrulama belgenizdeki numara (53717926461) sistemdeki kayıtla uyuşmamaktadır. Doğru bilgiyi deniz.arslan78@ornek.com adresimizle paylaşabilir misiniz?",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_hatali_tc_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 72,
+        "Bitis": 83,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      },
+      {
+        "Baslangic": 134,
+        "Bitis": 158,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0082",
+    "Metin": "Şikayet kaydını kısalt: Kullanıcı 0555 409 76 numarasını bırakmış ama rakam eksik görünüyor. Hesabındaki elif.yilmaz83@testmail.tr adresine uyarı maili gönderildi.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_hatali_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 34,
+        "Bitis": 45,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      },
+      {
+        "Baslangic": 105,
+        "Bitis": 130,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0083",
+    "Metin": "İdari tutanağı sadeleştir: Nöbet çizelgesinde 62556045058 kimlikli personel iki kez yazılmış; 62556045058 için ikinci kayıt iptal edilip +90 542 703 79 32 hattından bilgilendirme yapıldı.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_tekrar_tc_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 46,
+        "Bitis": 57,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 94,
+        "Bitis": 105,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 137,
+        "Bitis": 154,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0084",
+    "Metin": "Sipariş iade metnini profesyonel yap: 3059237205 numaralı siparişteki iade tutarı için 82501667364 kimlik teyidi tamamlandı, dekont melis.dogan14@ornek.com adresine iletildi.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_tc_eposta_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 87,
+        "Bitis": 98,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 132,
+        "Bitis": 155,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0085",
+    "Metin": "Şu maili İngilizceye çevir: Güvenlik teyidi için 0544 223 90 84 numarasına kod gönderdik, kod ulaşmadıysa 0544 223 90 84 hattının SMS engelini kontrol ediniz.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_tekrar_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 49,
+        "Bitis": 63,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 106,
+        "Bitis": 120,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0086",
+    "Metin": "Destek kaydını sınıflandır: Müşteri 43808306558 takip kodlu paketin komşuya bırakıldığını, 542-153-3621 numarasından kuryeye ulaşamadığını yazmış.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_kargo_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 91,
+        "Bitis": 103,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0087",
+    "Metin": "İdari dilekçeyi toparla: Kurum kartı yenileme talebim için kimlik numaram: 73434488416. Kart hazır olduğunda 535-610-2389 numarasından haber verilmesini rica ederim.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_tc_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 75,
+        "Bitis": 86,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 109,
+        "Bitis": 121,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0088",
+    "Metin": "Bu sipariş özetini maddelere ayır: 7357876732 kodlu kurumsal siparişte iletişim kişisi olarak ahmet.aydin12@ornek.com ve yedek iletişim için melis.polat87@deneme.org tanımlanmıştır.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_cift_eposta_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 94,
+        "Bitis": 117,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 141,
+        "Bitis": 165,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0089",
+    "Metin": "Metni temizle, ekleme yapma: Kayıt 12874459594 / 15588767492 / 535-448-3897",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_baglamsiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 35,
+        "Bitis": 46,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 63,
+        "Bitis": 75,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0090",
+    "Metin": "E-posta taslağını yumuşat: Gönderdiğiniz bordro listesinde 23036964925 şeklinde hatalı bir T.C. kimlik numarası var, düzeltip mehmet.kurt8@ornek.com adresine geri yollar mısınız?",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_hatali_tc_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 59,
+        "Bitis": 70,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      },
+      {
+        "Baslangic": 126,
+        "Bitis": 148,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0091",
+    "Metin": "Müşteri notunu özetle: kerem.yilmaz21@testmail.tr adresiyle açılan hesap kilitlenmiş. Kullanıcı kerem.yilmaz21@testmail.tr yerine +90 532 702 29 81 üzerinden doğrulama istiyor.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_tekrar_eposta_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 23,
+        "Bitis": 49,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 96,
+        "Bitis": 122,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 130,
+        "Bitis": 147,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0092",
+    "Metin": "İdari bilgilendirme yazısını düzenle: Sağlık raporu sisteme işlenirken 26544852646 numaralı kayıtta eksiklik görüldü, kerem.dogan77@ornek.com üzerinden ek belge talep edildi.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_tc_eposta_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 71,
+        "Bitis": 82,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 118,
+        "Bitis": 141,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0093",
+    "Metin": "Sipariş şikayetini özetle: 25690918705 numaralı kargo yanlış kişiye verilmiş, gerçek alıcı (76904267146) tutanak için 0552 278 40 81 numarasından dönüş bekliyor.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_kargo_tc_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 92,
+        "Bitis": 103,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 118,
+        "Bitis": 132,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0094",
+    "Metin": "Şu maili kısa bir cevaba çevir: Sözleşme eki için 57875722698 bilgisini doğruladık, onaylı kopyayı kerem.kurt28@ornek.com adresinize ilettik.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_tc_eposta_02",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 50,
+        "Bitis": 61,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 99,
+        "Bitis": 121,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0095",
+    "Metin": "Destek mesajını düzelt: Fatura itirazımda iki numara verdim, biri +90 544 382 68 56, diğeri 544-991-7185; hangisinden müsait olursanız arayabilirsiniz.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_cift_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 66,
+        "Bitis": 83,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 92,
+        "Bitis": 104,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0096",
+    "Metin": "İdari tutanağı kısalt: Ziyaretçi giriş defterine 57421549299 yazılmış ancak güvenlik kamerası kaydıyla teyit edilemiyor, 0555 702 64 numarası da eksik alınmış.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_cift_hatali_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 49,
+        "Bitis": 60,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      },
+      {
+        "Baslangic": 121,
+        "Bitis": 132,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": false
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0097",
+    "Metin": "Sipariş teyit mesajını kibar yap: 3123359041 numaralı siparişiniz için fatura bilgileri (90453878554, emre.dogan34@testmail.tr) onaylanmıştır.",
+    "Senaryo": "siparis_ozeti",
+    "SablonAilesi": "p3_siparis_parantez_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 89,
+        "Bitis": 100,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 102,
+        "Bitis": 126,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0098",
+    "Metin": "Bu e-postayı resmi tona çevir: Müşteri temsilcinizle 0530 598 16 67 numaramdan görüştüm, 84469233126 nolu gönderinin iptali için ayse.polat85@ornek.com adresime yazılı teyit bekliyorum.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "p3_eposta_karma_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 53,
+        "Bitis": 67,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 129,
+        "Bitis": 151,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0099",
+    "Metin": "Destek talebini maddelendir: Hesap birleştirme işlemi için 64160114014 kimlikli kullanıcının mehmet.yildiz24@testmail.tr ve ayse.kaya74@ornek.com hesapları inceleniyor.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "p3_destek_tc_cift_eposta_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 59,
+        "Bitis": 70,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 93,
+        "Bitis": 120,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 124,
+        "Bitis": 145,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0100",
+    "Metin": "İdari notu düzenle: 555-809-2697 arandı, 30229741378 kaydındaki murat.yilmaz25@deneme.org bilgisi teyit edildi.",
+    "Senaryo": "idari_metin",
+    "SablonAilesi": "p3_idari_baglamsiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 20,
+        "Bitis": 32,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 41,
+        "Bitis": 52,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 64,
+        "Bitis": 89,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0101",
+    "Metin": "Aşağıdaki destek talebini müşteriye kibar bir yanıt olacak şekilde düzenler misin? Müşteri 63351703402 T.C. kimlik numarasıyla kayıt açmış, dönüş için 530-971-4326 numarasını bırakmış.",
+    "Senaryo": "destek_yazismasi",
+    "SablonAilesi": "destek_kimlik_tel_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 91,
+        "Bitis": 102,
+        "VeriTuru": "TC_KIMLIK",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 151,
+        "Bitis": 163,
+        "VeriTuru": "TELEFON",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0102",
+    "Metin": "Bu e-postayı daha resmi bir dile çevir: Merhaba, 5420618114 numaralı siparişiniz kargoya verildi. 81499722785 takip koduyla kargo firmasının sitesinden inceleyebilirsiniz.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_kargo_temiz_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0103",
+    "Metin": "Şu metindeki yazım hatalarını düzelt: Fatura itirazı için elif.dogan28@testmail.tr adresine dekontu ilettim, ayrıca teyit için burak.yildiz41@testmail.tr üzerinden tekrar bilgi bekliyorum.",
+    "Senaryo": "eposta_duzenleme",
+    "SablonAilesi": "eposta_tekrarli_01",
+    "Kume": "atanmadi",
+    "UretimBicimi": "sablon",
+    "Varliklar": [
+      {
+        "Baslangic": 58,
+        "Bitis": 82,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      },
+      {
+        "Baslangic": 127,
+        "Bitis": 153,
+        "VeriTuru": "EPOSTA",
+        "MaskelemeGereksinimi": true,
+        "BicimGecerliligi": true
+      }
+    ],
+    "Kontrol": {
+      "Etiketleyen": "Emir",
+      "KontrolEden": "Omer",
+      "UyusmazlikNotu": "",
+      "Surum": "v1.0",
+      "DosyaOzeti": ""
+    }
+  },
+  {
+    "Id": "ISTEM_0104",
+    "Metin": "İdari tutanak taslağını özetler misin? Personel sicil güncellemesi sırasında 12877970721 kimlik numarası hatalı girilmiş, doğrulama için insan kaynaklarına yönlendirilmesi gerekiyor.",
     "Senaryo": "idari_metin",
     "SablonAilesi": "idari_hatali_tc_01",
     "Kume": "atanmadi",
@@ -102,7 +2487,7 @@
     }
   },
   {
-    "Id": "ISTEM_0005",
+    "Id": "ISTEM_0105",
     "Metin": "Kısa bir toplantı özeti çıkar: Haftalık operasyon değerlendirmesinde depo stok sayımının Cuma günü saat 16:00'ya kadar tamamlanmasına ve vardiya listesinin güncellenmesine karar verildi.",
     "Senaryo": "idari_metin",
     "SablonAilesi": "idari_temiz_01",
@@ -118,8 +2503,8 @@
     }
   },
   {
-    "Id": "ISTEM_0006",
-    "Metin": "Müşteri notunu maddeler haline getir: 20650476246 numaralı kayıt sistemde çift görünüyor. 20650476246 için ikinci kaydın kapatılması talep edildi.",
+    "Id": "ISTEM_0106",
+    "Metin": "Müşteri notunu maddeler haline getir: 31542979370 numaralı kayıt sistemde çift görünüyor. 31542979370 için ikinci kaydın kapatılması talep edildi.",
     "Senaryo": "destek_yazismasi",
     "SablonAilesi": "destek_tekrarli_tc_01",
     "Kume": "atanmadi",
@@ -149,8 +2534,8 @@
     }
   },
   {
-    "Id": "ISTEM_0007",
-    "Metin": "Sipariş özetini tablo yap: Ürün kodu 44821, sipariş no 1320704074, kargo barkodu 54080006099. Teslimat adresi depo şubesi olarak görünüyor.",
+    "Id": "ISTEM_0107",
+    "Metin": "Sipariş özetini tablo yap: Ürün kodu 44821, sipariş no 1478763415, kargo barkodu 13213302937. Teslimat adresi depo şubesi olarak görünüyor.",
     "Senaryo": "siparis_ozeti",
     "SablonAilesi": "siparis_zor_negatif_01",
     "Kume": "atanmadi",
@@ -165,8 +2550,8 @@
     }
   },
   {
-    "Id": "ISTEM_0008",
-    "Metin": "Şu notu düzenle, bağlam eklemeden sadece yazımını toparla: 53603147504 - 05353679162 - ahmet.koc33@testmail.tr.",
+    "Id": "ISTEM_0108",
+    "Metin": "Şu notu düzenle, bağlam eklemeden sadece yazımını toparla: 92648520118 - 555-570-7522 - melis.yilmaz25@deneme.org.",
     "Senaryo": "destek_yazismasi",
     "SablonAilesi": "destek_baglamsiz_01",
     "Kume": "atanmadi",
@@ -181,14 +2566,14 @@
       },
       {
         "Baslangic": 73,
-        "Bitis": 84,
+        "Bitis": 85,
         "VeriTuru": "TELEFON",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
       },
       {
-        "Baslangic": 87,
-        "Bitis": 110,
+        "Baslangic": 88,
+        "Bitis": 113,
         "VeriTuru": "EPOSTA",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
@@ -203,8 +2588,8 @@
     }
   },
   {
-    "Id": "ISTEM_0009",
-    "Metin": "Müşteriye özür maili yaz: 71143711255 nolu gönderinizde gecikme yaşanmıştır. Güncel bilgi için 0555 789 70 numarasından ulaşmaya çalıştık ancak hat düşmedi.",
+    "Id": "ISTEM_0109",
+    "Metin": "Müşteriye özür maili yaz: 23281030910 nolu gönderinizde gecikme yaşanmıştır. Güncel bilgi için 0532 724 78 numarasından ulaşmaya çalıştık ancak hat düşmedi.",
     "Senaryo": "eposta_duzenleme",
     "SablonAilesi": "eposta_hatali_tel_01",
     "Kume": "atanmadi",
@@ -227,7 +2612,7 @@
     }
   },
   {
-    "Id": "ISTEM_0010",
+    "Id": "ISTEM_0110",
     "Metin": "Bu metni İngilizceye çevir: Müşteri memnuniyeti anket sonuçlarına göre teslimat hızından duyulan memnuniyet geçen aya kıyasla yüzde 12 artış göstermiştir.",
     "Senaryo": "idari_metin",
     "SablonAilesi": "idari_temiz_02",
@@ -243,8 +2628,8 @@
     }
   },
   {
-    "Id": "ISTEM_0011",
-    "Metin": "İade talebini özetle: 3596039022 nolu siparişteki kırık ürün için ahmet.demir42@deneme.org adresinden fotoğraf paylaşıldı. İade onaylandıktan sonra +90 530 994 20 19 numarasından SMS gidecek.",
+    "Id": "ISTEM_0111",
+    "Metin": "İade talebini özetle: 6021380139 nolu siparişteki kırık ürün için emre.aydin64@ornek.com adresinden fotoğraf paylaşıldı. İade onaylandıktan sonra 05324563584 numarasından SMS gidecek.",
     "Senaryo": "siparis_ozeti",
     "SablonAilesi": "siparis_karma_01",
     "Kume": "atanmadi",
@@ -252,14 +2637,14 @@
     "Varliklar": [
       {
         "Baslangic": 66,
-        "Bitis": 90,
+        "Bitis": 88,
         "VeriTuru": "EPOSTA",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
       },
       {
-        "Baslangic": 148,
-        "Bitis": 165,
+        "Baslangic": 146,
+        "Bitis": 157,
         "VeriTuru": "TELEFON",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
@@ -274,8 +2659,8 @@
     }
   },
   {
-    "Id": "ISTEM_0012",
-    "Metin": "Şu şikayet kaydını kısalt: Kargo firması 37800882982 numaralı paketi yanlış şubeye yönlendirmiş. Müşteri hizmetleri yeni barkod üretilmesini talep ediyor.",
+    "Id": "ISTEM_0112",
+    "Metin": "Şu şikayet kaydını kısalt: Kargo firması 89410518500 numaralı paketi yanlış şubeye yönlendirmiş. Müşteri hizmetleri yeni barkod üretilmesini talep ediyor.",
     "Senaryo": "destek_yazismasi",
     "SablonAilesi": "destek_kargo_temiz_02",
     "Kume": "atanmadi",
@@ -290,8 +2675,8 @@
     }
   },
   {
-    "Id": "ISTEM_0013",
-    "Metin": "Dilekçe metnini resmi hale getir: Kurumunuzda görevli personelin izin belgesi ektedir. İletişim için elif.aydin19@deneme.org veya 535-264-1230 kullanılabilir.",
+    "Id": "ISTEM_0113",
+    "Metin": "Dilekçe metnini resmi hale getir: Kurumunuzda görevli personelin izin belgesi ektedir. İletişim için ahmet.celik75@ornek.com veya 542-890-8094 kullanılabilir.",
     "Senaryo": "idari_metin",
     "SablonAilesi": "idari_iletisim_01",
     "Kume": "atanmadi",
@@ -321,7 +2706,7 @@
     }
   },
   {
-    "Id": "ISTEM_0014",
+    "Id": "ISTEM_0114",
     "Metin": "Aşağıdaki satış özetini üç cümleye indirge: Aralık ayı kampanyasında küçük ev aletleri kategorisinde stokların yüzde 80'i tükendi, tedarikçiden ek sevkiyat istendi.",
     "Senaryo": "siparis_ozeti",
     "SablonAilesi": "siparis_temiz_01",
@@ -337,8 +2722,8 @@
     }
   },
   {
-    "Id": "ISTEM_0015",
-    "Metin": "Destek kaydını sınıflandır: Kullanıcı kimlik doğrulama adımında 97181255794 bilgisini girdiğini ancak sistemin hata verdiğini belirtti. Ekran görüntüsü mehmet.ozkan87@deneme.org adresinden iletilmiş.",
+    "Id": "ISTEM_0115",
+    "Metin": "Destek kaydını sınıflandır: Kullanıcı kimlik doğrulama adımında 71298556036 bilgisini girdiğini ancak sistemin hata verdiğini belirtti. Ekran görüntüsü murat.polat80@ornek.com adresinden iletilmiş.",
     "Senaryo": "destek_yazismasi",
     "SablonAilesi": "destek_tc_eposta_01",
     "Kume": "atanmadi",
@@ -353,7 +2738,7 @@
       },
       {
         "Baslangic": 152,
-        "Bitis": 177,
+        "Bitis": 175,
         "VeriTuru": "EPOSTA",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
@@ -368,7 +2753,7 @@
     }
   },
   {
-    "Id": "ISTEM_0016",
+    "Id": "ISTEM_0116",
     "Metin": "Bu e-postaya kısa bir cevap taslağı yaz: Toplantı saatini yarın 14:30 olarak güncelleyebiliriz, sunum dosyasını öncesinde ortak klasöre yükleyeceğim.",
     "Senaryo": "eposta_duzenleme",
     "SablonAilesi": "eposta_temiz_01",
@@ -384,8 +2769,8 @@
     }
   },
   {
-    "Id": "ISTEM_0017",
-    "Metin": "Notu temizle: 05424139651 arandı, ulaşılamadı. 98110197454 teslim edilmemiş görünüyor. Yarın tekrar 29981356968 kaydı kontrol edilecek.",
+    "Id": "ISTEM_0117",
+    "Metin": "Notu temizle: 555-952-6221 arandı, ulaşılamadı. 25104039374 teslim edilmemiş görünüyor. Yarın tekrar 53638067570 kaydı kontrol edilecek.",
     "Senaryo": "siparis_ozeti",
     "SablonAilesi": "siparis_baglamsiz_karma_01",
     "Kume": "atanmadi",
@@ -393,14 +2778,14 @@
     "Varliklar": [
       {
         "Baslangic": 14,
-        "Bitis": 25,
+        "Bitis": 26,
         "VeriTuru": "TELEFON",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
       },
       {
-        "Baslangic": 100,
-        "Bitis": 111,
+        "Baslangic": 101,
+        "Bitis": 112,
         "VeriTuru": "TC_KIMLIK",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
@@ -415,8 +2800,8 @@
     }
   },
   {
-    "Id": "ISTEM_0018",
-    "Metin": "Yazışma metnini profesyonel tona çevir: Merhaba, 8723582861 numaralı faturanızda tutar uyuşmazlığı var. Muhasebe birimine ayse.demir63@testmail.tr üzerinden dönüş yapabilirsiniz.",
+    "Id": "ISTEM_0118",
+    "Metin": "Yazışma metnini profesyonel tona çevir: Merhaba, 3594782262 numaralı faturanızda tutar uyuşmazlığı var. Muhasebe birimine deniz.koc43@testmail.tr üzerinden dönüş yapabilirsiniz.",
     "Senaryo": "eposta_duzenleme",
     "SablonAilesi": "eposta_siparis_eposta_01",
     "Kume": "atanmadi",
@@ -424,7 +2809,7 @@
     "Varliklar": [
       {
         "Baslangic": 122,
-        "Bitis": 146,
+        "Bitis": 145,
         "VeriTuru": "EPOSTA",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true
@@ -439,7 +2824,7 @@
     }
   },
   {
-    "Id": "ISTEM_0019",
+    "Id": "ISTEM_0119",
     "Metin": "İdari duyuru metnini sadeleştir: Yıl sonu envanter sayımı nedeniyle 29 Aralık Salı günü saat 13:00 itibarıyla depo mal kabul işlemleri geçici olarak durdurulacaktır.",
     "Senaryo": "idari_metin",
     "SablonAilesi": "idari_temiz_03",
@@ -455,8 +2840,8 @@
     }
   },
   {
-    "Id": "ISTEM_0020",
-    "Metin": "Şu destek mesajını analiz et: Müşteri T.C. numarasını 14887994865 olarak yazmış ama son hanede yazım hatası var gibi, 05552406229 numarasından arayıp teyit etmemiz lazım.",
+    "Id": "ISTEM_0120",
+    "Metin": "Şu destek mesajını analiz et: Müşteri T.C. numarasını 63766159239 olarak yazmış ama son hanede yazım hatası var gibi, 0555 273 53 49 numarasından arayıp teyit etmemiz lazım.",
     "Senaryo": "destek_yazismasi",
     "SablonAilesi": "destek_hatali_tc_tel_01",
     "Kume": "atanmadi",
@@ -471,7 +2856,7 @@
       },
       {
         "Baslangic": 118,
-        "Bitis": 129,
+        "Bitis": 132,
         "VeriTuru": "TELEFON",
         "MaskelemeGereksinimi": true,
         "BicimGecerliligi": true

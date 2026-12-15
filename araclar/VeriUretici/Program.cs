@@ -3,16 +3,16 @@ using System.Text.Encodings.Web;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 
-// Sabit tohum (tekrar üretilebilirlik için)
 var rng = new Random(42);
 
 string projeKoku = ProjeKokunuBul();
-string hamDosya = Path.Combine(projeKoku, "veri_ham", "sablonlar.json");
+string hamKlasor = Path.Combine(projeKoku, "veri_ham");
 string ciktiDosya = Path.Combine(projeKoku, "veri_islenmis", "istemler_v1.json");
 
-if (!File.Exists(hamDosya))
+var hamDosyalar = Directory.GetFiles(hamKlasor, "*.json").OrderBy(f => f).ToList();
+if (hamDosyalar.Count == 0)
 {
-    Console.WriteLine($"HATA: {hamDosya} bulunamadı. Önce veri_ham/sablonlar.json dosyasını ekleyin.");
+    Console.WriteLine($"HATA: {hamKlasor} içinde hiç .json dosyası bulunamadı.");
     return;
 }
 
@@ -23,8 +23,12 @@ var jsonAyar = new JsonSerializerOptions
     Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
 };
 
-var sablonlar = JsonSerializer.Deserialize<List<SablonKaydi>>(File.ReadAllText(hamDosya, Encoding.UTF8), jsonAyar)
-                ?? new List<SablonKaydi>();
+var sablonlar = new List<SablonKaydi>();
+foreach (var dosya in hamDosyalar)
+{
+    var parca = JsonSerializer.Deserialize<List<SablonKaydi>>(File.ReadAllText(dosya, Encoding.UTF8), jsonAyar);
+    if (parca != null) sablonlar.AddRange(parca);
+}
 
 var sonuclar = new List<IstemKaydi>();
 var etiketRegex = new Regex(@"\{(TC_GECERLI|TC_HATALI|TEL|TEL_HATALI|EPOSTA|KARGO|SIPARIS)(_\d+)?\}");
@@ -47,9 +51,7 @@ foreach (var s in sablonlar)
 
         (string deger, string? veriTuru, bool gecerli) uretilen;
         if (tekrarli && tekrarOnbellek.TryGetValue(tamEtiket, out var kayitli))
-        {
             uretilen = kayitli;
-        }
         else
         {
             uretilen = DegerUret(anaTur, rng);
@@ -61,15 +63,7 @@ foreach (var s in sablonlar)
         int bitis = sb.Length;
 
         if (uretilen.veriTuru != null)
-        {
-            varliklar.Add(new VarlikEtiketi(
-                baslangic,
-                bitis,
-                uretilen.veriTuru,
-                true,
-                uretilen.gecerli
-            ));
-        }
+            varliklar.Add(new VarlikEtiketi(baslangic, bitis, uretilen.veriTuru, true, uretilen.gecerli));
 
         sonIndeks = m.Index + m.Length;
     }
@@ -90,7 +84,14 @@ foreach (var s in sablonlar)
 }
 
 File.WriteAllText(ciktiDosya, JsonSerializer.Serialize(sonuclar, jsonAyar), Encoding.UTF8);
-Console.WriteLine($"Tamamlandı! {sonuclar.Count} istem -> {ciktiDosya}");
+
+int temizSayisi = sonuclar.Count(x => x.Varliklar.Count == 0);
+int tcSayisi = sonuclar.SelectMany(x => x.Varliklar).Count(v => v.VeriTuru == "TC_KIMLIK");
+int telSayisi = sonuclar.SelectMany(x => x.Varliklar).Count(v => v.VeriTuru == "TELEFON");
+int epostaSayisi = sonuclar.SelectMany(x => x.Varliklar).Count(v => v.VeriTuru == "EPOSTA");
+
+Console.WriteLine($"Tamamlandı! Toplam {sonuclar.Count} istem ({hamDosyalar.Count} dosyadan) -> {ciktiDosya}");
+Console.WriteLine($"Dağılım -> PII içermeyen: {temizSayisi} | TC_KIMLIK: {tcSayisi} | TELEFON: {telSayisi} | EPOSTA: {epostaSayisi}");
 
 static (string Deger, string? Tur, bool Gecerli) DegerUret(string etiket, Random rng) => etiket switch
 {
@@ -127,7 +128,7 @@ static string TelefonUret(Random rng, bool gecerli)
     string p2 = rng.Next(10, 100).ToString();
     string p3 = rng.Next(10, 100).ToString();
 
-    if (!gecerli) return $"0{op} {p1} {p2}"; // Eksik haneli hatalı biçim
+    if (!gecerli) return $"0{op} {p1} {p2}";
 
     return rng.Next(4) switch
     {
@@ -140,15 +141,11 @@ static string TelefonUret(Random rng, bool gecerli)
 
 static string EpostaUret(Random rng)
 {
-    string[] adlar = ["ahmet", "mehmet", "ayse", "fatma", "can", "elif", "burak", "zeynep", "emre", "selin"];
-    string[] soyadlar = ["yilmaz", "kaya", "demir", "celik", "sahin", "ozkan", "aydin", "arslan", "koc", "kurt"];
+    string[] adlar = ["ahmet", "mehmet", "ayse", "fatma", "can", "elif", "burak", "zeynep", "emre", "selin", "murat", "deniz", "kerem", "melis"];
+    string[] soyadlar = ["yilmaz", "kaya", "demir", "celik", "sahin", "ozkan", "aydin", "arslan", "koc", "kurt", "aksoy", "polat", "dogan", "yildiz"];
     string[] alanlar = ["ornek.com", "deneme.org", "testmail.tr"];
 
-    string ad = adlar[rng.Next(adlar.Length)];
-    string soyad = soyadlar[rng.Next(soyadlar.Length)];
-    string alan = alanlar[rng.Next(alanlar.Length)];
-    int sayi = rng.Next(1, 99);
-    return $"{ad}.{soyad}{sayi}@{alan}";
+    return $"{adlar[rng.Next(adlar.Length)]}.{soyadlar[rng.Next(soyadlar.Length)]}{rng.Next(1, 99)}@{alanlar[rng.Next(alanlar.Length)]}";
 }
 
 static string RastgeleRakam(Random rng, int uzunluk)
