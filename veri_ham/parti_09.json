@@ -1,0 +1,302 @@
+[
+  {
+    "metin": "Bu e-postayı daha kısa ve profesyonel bir dille düzenler misin? Merhaba, yıl sonu performans değerlendirme formlarının doldurulması için sistem Cuma akşamı kapanacaktır. Eksik kalan maddeleri zamanında tamamlamanızı rica ederim.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_temiz_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Müşteriye kibar bir bilgilendirme yanıtı oluştur: Yeni güncellemeyle birlikte sipariş geçmişi ekranına tarih ve kategoriye göre filtreleme özelliği eklenmiştir.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_temiz_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Aşağıdaki depo sevkiyat notunu üç maddeye böl: Doğu Marmara mağazalarına ayrılan kışlık aksesuar kolileri sabah 07:00'de yüklenip tek araçla dağıtıma çıkacaktır; barkod listesi şoföre teslim edildi.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_temiz_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İdari duyurudaki anlatım bozukluklarını düzelt: Ofis katlarındaki çay ocaklarının temizlik ve bakım çalışması Cumartesi günü yapılacağından çalışma alanlarının boş bırakılması rica olunur.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_temiz_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Bu maili İngilizceye çevirir misin? Bulut yedekleme hizmeti için sunduğunuz yıllık teklif incelenmiş olup teknik toplantı için önümüzdeki Çarşamba günü uygundur.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_temiz_02",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Destek kaydını tek cümlede özetle: Kullanıcı mobil uygulamada bildirim geçmişini temizle butonuna bastığında ekranın donduğunu bildirdi, mobil geliştirme ekibine hata kaydı açıldı.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_temiz_02",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Şu satış özetini sadeleştir: Kış kampanyası döneminde ev tekstili kategorisinde mağaza içi satışlar yüzde 16 artarken çevrimiçi iptal oranı yüzde 2 seviyesine gerilemiştir.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_temiz_02",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Toplantı tutanağını resmi dile çevir: Bilgi güvenliği kuralları gereği toplantı salonlarındaki kablosuz ağ şifrelerinin her ayın ilk iş günü yenilenmesine karar verilmiştir.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_temiz_02",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Bu e-postanın tonunu yumuşat: Geçen hafta istediğimiz maliyet tablosunu hâlâ iletmediniz, bütçe sunumu yarın sabah olduğu için akşam olmadan dosyayı göndermeniz gerekiyor.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_temiz_03",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Müşteri sorusuna kısa bir cevap taslağı yaz: Puan bakiyenizi sepet tutarının yüzde yirmisine kadar olan alışverişlerinizde ödeme adımında doğrudan kullanabilirsiniz.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_temiz_03",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Satın alma özetini düzenle: Yeni laboratuvar kurulumu için tedarik edilen on beş adet masaüstü bilgisayar ve kesintisiz güç kaynakları merkez depoya eksiksiz indirildi.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_temiz_03",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Kurum içi bilgilendirme yazısını kısalt: Yıl sonu envanter sayımı sebebiyle malzeme talep formu Pazartesi gününden Çarşamba akşamına kadar geçici olarak kapalı olacaktır.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_temiz_03",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Bu e-postaya profesyonel bir kapanış ekle: Proje teslim sürecindeki uyumlu çalışmanız ve zamanında desteğiniz için teşekkür eder, yeni dönem çalışmalarında başarılar dileriz.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_temiz_04",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Yardım rehberi metnini daha anlaşılır yap: Hesap şifrenizi arka arkaya beş kez yanlış girdiğinizde güvenlik amacıyla oturum açma işlemi on beş dakika boyunca kilitlenir.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_temiz_04",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İdari yönergeyi maddelendir: Kurum dışına çıkarılan demirbaş ekipmanlar için zimmet formu doldurulması ve dönüşte bilgi işlem birimine teslim teyidi verilmesi zorunludur.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_temiz_04",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Müşteriye bilgilendirme maili hazırla: {SIPARIS} numaralı siparişiniz özenle paketlendi ve {KARGO} takip koduyla kargo firmasına teslim edildi.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_zor_neg_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Kargo şikayet kaydını özetle: {KARGO} barkodlu gönderi iki gündür dağıtım merkezinde bekliyor görünüyor, taşıyıcı firmadan öncelikli çıkış talep edildi.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_zor_neg_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Sipariş değişim özetini tablo yap: Orijinal sipariş {SIPARIS}, yeni değişim numarası {SIPARIS}, geri dönen kargo kodu {KARGO}.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_zor_neg_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İdari evrak tutanağını düzelt: Ankara merkez ofisine yollanan denetim dosyası {KARGO} barkoduyla postalandı, giden evrak defterine {SIPARIS} numarasıyla kaydedildi.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_zor_neg_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Bu e-postayı kısalt: {SIPARIS} kodlu siparişinizin irsaliyesi sisteme yüklendi, ürünleriniz {KARGO} kargo takip numarasıyla yola çıktı.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_zor_neg_02",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Destek talebine kibar bir yanıt yaz: {KARGO} takip numaralı paketiniz teslimat saatinde adres kapalı olduğu için şubeye dönmüş, {SIPARIS} nolu siparişinizi yarın tekrar yönlendiriyoruz.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_zor_neg_02",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Depo kabul özetini sadeleştir: {KARGO} ve {KARGO} barkodlu iki koli sarf malzeme hasarsız teslim alındı, {SIPARIS} numaralı kabul fişi kapatıldı.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_zor_neg_02",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Satın alma tutanağını resmi dile çevir: {SIPARIS} sayılı talep kapsamında temin edilen barkod yazıcılar {KARGO} gönderi koduyla lojistik birimine ulaştı.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_zor_neg_02",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İade kabul mailini toparla: {KARGO} barkoduyla depomuza gelen iade ürünü incelendi, {SIPARIS} kodlu siparişin ödemesi kartınıza geri yatırıldı.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_zor_neg_03",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Şu destek mesajını maddelendir: Müşteri {SIPARIS} nolu siparişin ambalajının ıslak geldiğini, {KARGO} barkodlu koliyi tutanakla iade ettiğini bildirdi.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_zor_neg_03",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Bu e-postayı resmi dile çevir: Merhaba, kurum içi spor salonu üyeliğimin tanımlanması için T.C. kimlik numaramı ({TC_GECERLI}) ve cep telefonumu ({TEL}) iletiyorum.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_tc_tel_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Destek kaydını özetle: Müşteri {EPOSTA} adresine fatura bildirimlerinin düşmediğini belirtti, kontrol için {TEL} numarasından aranmak istiyor.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_eposta_tel_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İdari yazıyı kontrol et: Yurtdışı fuar katılım listesinde {TC_GECERLI} kimlik numaralı çalışanın e-posta adresi {EPOSTA}, ulaşım telefonu {TEL} olarak yer alıyor.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_tam_paket_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Sipariş kaydını düzenle: {SIPARIS} numaralı siparişte kurye {TEL} numarasından ulaşamadığı için teslimat kodunu {EPOSTA} adresine gönderdi.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_karma_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Sadece noktalama ve boşlukları düzelt: {TEL} - {TC_GECERLI} - {EPOSTA}.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_baglamsiz_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Şu e-postaya nazik bir cevap hazırla: İlettiğiniz sözleşme ekindeki T.C. kimlik numarası ({TC_HATALI}) doğrulama kontrolünden geçmedi, güncel bilgiyi {EPOSTA} adresine atabilir misiniz?",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_hatali_tc_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Destek talebini kısalt: Kullanıcı teknik destek formunda {TEL_HATALI} yazmış, eksik hane nedeniyle arama yapılamadı; kayıtlı {EPOSTA} adresine dönüş geçildi.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_hatali_tel_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İdari tutanağı sadeleştir: Yıllık eğitim katılım çizelgesinde {TC_GECERLI_1} kimlikli personel çift yazılmış; {TC_GECERLI_1} kaydı düzeltilip {EPOSTA} adresine sertifika yollandı.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_tekrar_tc_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Sipariş faturası notunu profesyonel yap: {SIPARIS} kodlu siparişin e-arşiv faturası {TC_GECERLI} kimlik bilgisiyle kesildi ve {EPOSTA} adresine gönderildi.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_tc_eposta_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Bu maili İngilizceye çevir: Teslimat randevusunu teyit etmek için yarın sabah {TEL_1} hattınızı arayacağız, müsait olmazsanız {TEL_1} üzerinden SMS ile saat seçebilirsiniz.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_tekrar_tel_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Destek kaydını sınıflandır: Müşteri {KARGO} takip kodlu pakette kırık ürün çıktığını, görselleri {EPOSTA} adresinden attığını ve {TEL} numarasından dönüş beklediğini belirtti.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_kargo_karma_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İdari dilekçeyi resmi hale getir: Kurum içi kütüphane kartımın çıkarılması için kimlik numaram {TC_GECERLI} olup bilgilendirme için {TEL} hattımdan ulaşılabilir.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_tc_tel_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Sipariş özetini maddelendir: {SIPARIS} nolu kurumsal siparişte satın alma onayı {EPOSTA}, teslimat bildirimi ise {EPOSTA} adresine yönlendirilmiştir.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_cift_eposta_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Notu temizle, ekleme yapma: {KARGO} | {SIPARIS} | {TC_GECERLI} | {TEL}",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_baglamsiz_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "E-posta taslağını yumuşat: Düzenlediğiniz teminat mektubunda kimlik numaram {TC_HATALI} olarak geçmiş, doğrusu {TC_GECERLI} olacak; güncel metni {EPOSTA} adresime rica ederim.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_cift_tc_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Müşteri notunu özetle: {EPOSTA_1} adresiyle açılan üyelikte doğrulama maili gelmiyor, kullanıcı {EPOSTA_1} yerine {TEL} ile onay talep etti.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_tekrar_eposta_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İdari yazıyı düzenle: İlkyardım sertifikası listesinde {TC_GECERLI} kimlikli çalışanın iletişim adresi {EPOSTA} olarak güncellendi.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_tc_eposta_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Sipariş şikayetini kısalt: {KARGO} barkodlu gönderi alıcıya ({TC_GECERLI}) haber verilmeden apartman girişine bırakılmış, müşteri {TEL} numarasından şikayet açtı.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_kargo_tc_tel_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Bu maili kısa bir onaya çevir: Kimlik doğrulamanız ({TC_GECERLI}) başarıyla tamamlandı, eğitim platformu bağlantınız {EPOSTA} adresinize iletildi.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_tc_eposta_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Destek mesajını toparla: İş yerindeki numaram {TEL}, ulaşamazsanız diğer hattım {TEL} üzerinden montaj saatini teyit edebilirsiniz.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_cift_tel_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İdari tutanağı kısalt: Nöbet çizelgesinde {TC_HATALI} ve {TEL_HATALI} alanlarında eksik bilgi tespit edildi, insan kaynaklarına bildirildi.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_cift_hatali_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Sipariş teyit metnini kibar yap: {SIPARIS} numaralı siparişinizi teslim alacak yetkili ({TC_GECERLI}) onaylandı, kurye varışta {TEL} hattını arayacaktır.",
+    "senaryo": "siparis_ozeti",
+    "sablonAilesi": "p9_siparis_tc_tel_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Bu e-postayı resmi hale getir: {KARGO} numaralı gümrük gönderisinin evrak onayı için {TC_GECERLI} kimlik numaramı ve {EPOSTA} adresimi aşağıda paylaşıyorum.",
+    "senaryo": "eposta_duzenleme",
+    "sablonAilesi": "p9_eposta_kargo_tc_eposta_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "Destek talebini maddelendir: {TC_GECERLI} kimlikli kullanıcı eski {EPOSTA} hesabındaki sipariş kayıtlarının yeni {EPOSTA} adresine aktarılmasını istedi.",
+    "senaryo": "destek_yazismasi",
+    "sablonAilesi": "p9_destek_tc_cift_eposta_01",
+    "uretimBicimi": "sablon"
+  },
+  {
+    "metin": "İdari notu düzenle: {TC_GECERLI} teyit edildi, {EPOSTA} adresine yazı atıldı, {TEL} arandı.",
+    "senaryo": "idari_metin",
+    "sablonAilesi": "p9_idari_baglamsiz_01",
+    "uretimBicimi": "sablon"
+  }
+]
